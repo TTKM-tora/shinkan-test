@@ -1,0 +1,41 @@
+body {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: rgb(139, 207, 243);
+}
+
+header {
+  display: flex;
+  width: 100%;
+  padding: 20px;
+  height: 100px;
+  background-color: lightgreen;
+  align-items: center;
+}
+ 
+header h1 {
+  margin-right: auto;
+}
+
+header a {
+    text-decoration: none;
+}
+ 
+.menu-item {
+  list-style: none;
+  display: inline-block;
+  padding: 10px;
+}
+
+.murasaki {
+    color:purple;
+}
+
+.midori {
+    color:green;
+}
+
+details img {
+    max-width: 480px;
+    max-height: 640px;
+}
